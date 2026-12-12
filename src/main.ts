@@ -98,7 +98,7 @@ const CRE_POUNCE: Record<string, { dur: number; h: number }> = {
 // (blight_lancer*.svg) and the brute's mouth (brute*.svg). From behind the muzzle is hidden.
 const MUZZLE: Record<string, Record<View, [number, number]>> = {
   blight_lancer: { front: [0, -33.8], side: [11, -33.8], back: [0, -33.8] },
-  brute: { front: [0, -15], side: [14, -14.6], back: [0, -18] },
+  brute: { front: [0, -22.2], side: [19.8, -23.3], back: [0, -25.2] },
 };
 const CRE_STOMP: Record<string, { dur: number; h: number }> = {
   brute: { dur: 0.5, h: 9 },

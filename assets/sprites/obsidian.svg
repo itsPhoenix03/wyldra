@@ -1,10 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="38" height="32" viewBox="0 0 38 32">
-
 <ellipse cx="19" cy="29" rx="14" ry="2" fill="#111015" opacity=".27"/>
-<path d="m5 23 3-10 7-8 11-2 7 8-2 13-12 5-10-2Z" fill="#10151e" stroke="#080d13" stroke-width="1"/>
-<path d="m15 5 11-2 7 8-9 2-6 13-5-9Z" fill="#252435"/>
-<path d="m8 13 7-8 3 12-8 8-5-2Zm10 13 6-13 9-2-2 13-12 5Z" fill="#171a26"/>
-<path d="m15 5 6 6-3 6m8-14-2 10 7 11m-22 1 9 1" fill="none" stroke="#564465" stroke-width="1"/>
-<path d="m10 21 5-8 3 4m6-4 3-4m-8 17 5-13" fill="none" stroke="#8967a2" stroke-width=".8"/>
-<path d="m17 7 5-2m6 9 2-1m-19 12 5 2" stroke="#a194ac" stroke-width=".7" opacity=".8"/>
+<path d="M5 23 8 13 15 5 26 3 33 11 31 24 19 29 9 27Z" fill="#10151e" stroke="#080d13" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M8 13 15 5 26 3 22 9.4 14 13.2Z" fill="#2b2a3d"/>
+<path d="M15 5 26 3 22.4 6.2 16.8 7.4Z" fill="#3d3a54"/>
+<path d="M22 9.4 26 3 33 11 31 17.6 25 14.6Z" fill="#1d1f2e"/>
+<path d="M14 13.2 22 9.4 25 14.6 17.6 19.6Z" fill="#252435"/>
+<path d="M5 23 8 13 14 13.2 17.6 19.6 13 26.8 9 27Z" fill="#191c29"/>
+<path d="M5 23 8 13 10.2 13.4 8.4 22.6 9 27Z" fill="#232536"/>
+<path d="M13 26.8 17.6 19.6 25 14.6 24.6 22.4 19 29Z" fill="#141824"/>
+<path d="M25 14.6 31 17.6 31 24 19 29 24.6 22.4Z" fill="#0b0f17"/>
+<path d="M14 13.2 17.6 19.6 13 26.8M22 9.4 25 14.6 24.6 22.4M25 14.6 31 17.6" fill="none" stroke="#080d13" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M5.8 22.2 8.6 13.4 15.2 5.8 25.2 3.8" fill="none" stroke="#564465" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M10.6 21.4 14.4 15.2 17.2 17.4" fill="none" stroke="#8967a2" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M26.4 13.4 28.6 9.4M19.4 26.4 23.2 18.6" fill="none" stroke="#8967a2" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M17.2 7 21.8 5.4M28.2 8.8 30.6 12" fill="none" stroke="#a194ac" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" opacity=".85"/>
+<path d="M16.2 14.6 20.6 12" fill="none" stroke="#c9b8dc" stroke-width="0.55" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>
+<path d="M31.6 28.4 33 27.2 34.8 27.8 34 29.2Z" fill="#1d1f2e" stroke="#080d13" stroke-width="0.4" stroke-linejoin="round"/>
+<path d="M31.6 28.4 33 27.2 34.8 27.8 33.2 28.2Z" fill="#3d3a54"/>
+<path d="M18.4 10.2L18.85 11.35 20 11.8 18.85 12.25 18.4 13.4 17.95 12.25 16.8 11.8 17.95 11.35Z" fill="#eadff7"/>
+<path d="M29.4 8.5L29.71 9.29 30.5 9.6 29.71 9.91 29.4 10.7 29.09 9.91 28.3 9.6 29.09 9.29Z" fill="#d9c8ec"/>
+<path d="M10.8 18.7L11.05 19.35 11.7 19.6 11.05 19.85 10.8 20.5 10.55 19.85 9.9 19.6 10.55 19.35Z" fill="#d9c8ec"/>
 </svg>
