@@ -89,6 +89,22 @@
     .t-note .toast-ic { background: radial-gradient(circle at 50% 35%, #f6ead0, #c9ad78); box-shadow: 0 0 0 2px var(--ac), 0 0 0 3px #5a4126; }
     .t-note .toast-tx small { font-style: normal; }
 
+    /* Shown by main.ts while an automatic reconnect runs (the world is frozen behind it): a
+       dark plate like the notifications', above #gameUi (so it zooms itself) and under the windows.
+       Text changes only when the reconnect changes state; the dot's pulse is opacity-only. */
+    #reconnect { position: fixed; top: 34%; left: 50%; transform: translate(-50%, -50%); z-index: 13;
+                 zoom: var(--uiz, 1); display: none; pointer-events: none; text-align: center;
+                 padding: 14px 22px; font: 14px/1.45 var(--serif); color: var(--ink); text-shadow: 0 1px 0 rgba(0,0,0,.7);
+                 background: linear-gradient(180deg, rgba(34,24,16,.94), rgba(16,11,8,.94));
+                 border: 1px solid rgba(0,0,0,.75); border-radius: 8px;
+                 box-shadow: inset 0 1px 0 rgba(255,214,160,.12), 0 8px 40px rgba(0,0,0,.6); }
+    #reconnect .rc-title { color: var(--brass); font-size: 17px; font-weight: 600; margin-bottom: 6px; }
+    #reconnect .rc-dot { display: inline-block; width: 8px; height: 8px; margin-right: 8px; border-radius: 50%;
+                         background: var(--brass); vertical-align: middle; animation: rc-pulse 1.2s ease-in-out infinite; }
+    #reconnect .rc-hint { color: var(--ink-dim); font-size: 12px; font-style: italic; margin-top: 8px; }
+    @keyframes rc-pulse { 0%, 100% { opacity: 1; } 50% { opacity: .25; } }
+    @media (prefers-reduced-motion: reduce) { #reconnect .rc-dot { animation: none; } }
+
     /* the quickbar: slate sockets, each with the key that uses it */
     #quickbar { display: flex; flex-wrap: wrap; justify-content: center; gap: 5px; pointer-events: auto; }
     .slot { white-space: nowrap; }
@@ -844,6 +860,12 @@
         </div>
       </div>
     </div>
+  </div>
+  <!-- the automatic-reconnect indicator (main.ts showReconnect): over the HUD, under the windows -->
+  <div id="reconnect" role="status" aria-live="polite">
+    <div class="rc-title"><span class="rc-dot"></span>Connection lost — reconnecting…</div>
+    <div class="rc-detail"></div>
+    <div class="rc-hint">Your view is frozen until you are back in. Quit returns to the menu.</div>
   </div>
   <div id="chestPanel" class="board">
     <h3 class="board-title">📦 Chest</h3>

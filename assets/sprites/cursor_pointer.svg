@@ -1,12 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
-
 <path d="M19 2.4 20.3 5.2 23.1 6.5 20.3 7.8 19 10.6 17.7 7.8 14.9 6.5 17.7 5.2Z" fill="#10171d" stroke="#10171d" stroke-width="1.6" stroke-linejoin="round"/>
 <path d="M19 3.1 20 5.5 22.4 6.5 20 7.5 19 9.9 18 7.5 15.6 6.5 18 5.5Z" fill="#e98c47"/>
+<path d="M19 6.5H22.4L20 7.5 19 9.9Z" fill="#c96f35"/>
 <path d="M19 4.6 19.7 6 21.1 6.5 19.7 7 19 8.4 18.3 7 16.9 6.5 18.3 6Z" fill="#fff1bf"/>
 <polygon points="2.2,1.4 16.8,13.7 10.4,14.1 13.3,20.1 9.8,21.6 6.9,15.4 2.2,19.6" fill="#10171d" stroke="#10171d" stroke-width="2.4" stroke-linejoin="round"/>
 <polygon points="2.2,1.4 16.8,13.7 10.4,14.1 13.3,20.1 9.8,21.6 6.9,15.4 2.2,19.6" fill="#efba59"/>
+<path d="M4.7 3.5 11 13.9 6.9 15.4 4.7 17.5Z" fill="#f6c96e"/>
 <path d="M2.2 1.4 4.7 3.5 4.7 17.5 2.2 19.6Z" fill="#fff0bd"/>
 <path d="M2.2 1.4 16.8 13.7 11 13.9Z" fill="#c98438"/>
+<path d="M8 13.6 10.4 14.1 13.3 20.1 11.3 21Z" fill="#e0a24a"/>
 <path d="M6.9 15.4 9.8 21.6 11.3 21 8 13.6Z" fill="#b77330"/>
-<path d="M4.4 4 11.4 10" stroke="#fff6d5" stroke-width=".6"/>
+<path d="M4.4 4 11.4 10" fill="none" stroke="#fff6d5" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3.5 3.5000000000000004L3.7520000000000002 4.148000000000001 4.4 4.4 3.7520000000000002 4.652 3.5 5.300000000000001 3.2479999999999998 4.652 2.6 4.4 3.2479999999999998 4.148000000000001Z" fill="#ffffff"/>
 </svg>

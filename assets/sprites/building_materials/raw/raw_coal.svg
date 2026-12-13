@@ -1,8 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="42" height="34" viewBox="0 0 42 34">
 <ellipse cx="21" cy="31" rx="16" ry="2.3" fill="#171b1c" opacity=".26"/>
-<path d="M5 23 13 9 29 6 37 20 31 30 13 30Z" fill="#22292d" stroke="#12191d" stroke-width=".7"/>
-<path d="M13 9 29 6 25 18 11 20Z" fill="#586267"/><path d="M29 6 37 20 25 18Z" fill="#374045"/>
-<path d="M5 23 11 20 25 18 20 29 13 30Z" fill="#343d40"/><path d="M25 18 37 20 31 30 20 29Z" fill="#1b2227"/>
-<path d="M14 11 20 9M14 23 18 20M26 21 33 20" stroke="#88918d" stroke-width=".8"/>
-<path d="M20 29 25 18M11 20 13 9" stroke="#151d20" stroke-width=".8"/>
+<path d="M5 23.6 8.4 15 14.6 8.6 23.4 6 31.6 8.6 36.8 16.4 35.4 25 29.8 29.8 14.4 30.4 7.8 28Z" fill="#22292d" stroke="#12191d" stroke-width="0.7" stroke-linejoin="round"/>
+<path d="M8.4 15 14.6 8.6 23.4 6 26.8 10.6 20.2 15.6 11.6 17Z" fill="#586267"/>
+<path d="M14.6 8.6 23.4 6 20.6 9 16 10.6Z" fill="#727d82"/>
+<path d="M20.2 15.6 26.8 10.6 31.6 8.6 36.8 16.4 33.6 20.6 26.4 19.4Z" fill="#374045"/>
+<path d="M5 23.6 8.4 15 11.6 17 20.2 15.6 18.6 22.4 12.6 27.4 7.8 28Z" fill="#343d40"/>
+<path d="M18.6 22.4 20.2 15.6 26.4 19.4 33.6 20.6 35.4 25 29.8 29.8 22 29.6Z" fill="#1b2227"/>
+<path d="M7.8 28 12.6 27.4 18.6 22.4 22 29.6 14.4 30.4Z" fill="#262e33"/>
+<path d="M15.2 10.6 20.4 8.6" fill="none" stroke="#a9b2ae" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M27.6 11.6 31.2 10.4M9.6 18.2 12 17.4" fill="none" stroke="#88918d" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23.4 21.8 26.2 21" fill="none" stroke="#5d686d" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20.2 15.6 18.6 22.4 22 29.6M11.6 17 8.4 15" fill="none" stroke="#151d20" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M32.4 31 34 29.2 36.4 29.6 37 31.6 34.6 32.4Z" fill="#2a3236" stroke="#12191d" stroke-width="0.5" stroke-linejoin="round"/>
+<path d="M32.4 31 34 29.2 36.4 29.6 34.8 30.6Z" fill="#586267"/>
+<path d="M17.6 8.4L17.992 9.408000000000001 19 9.8 17.992 10.192 17.6 11.200000000000001 17.208000000000002 10.192 16.200000000000003 9.8 17.208000000000002 9.408000000000001Z" fill="#e6f0f0"/>
 </svg>

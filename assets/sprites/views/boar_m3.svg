@@ -1,15 +1,37 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="40" height="28" viewBox="0 0 40 28">
 <ellipse cx="20" cy="25" rx="15" ry="2" fill="#191512" opacity=".25"/>
-<g transform="translate(0 0.17) rotate(-13 10 19.5)"><path d="M8 19l4 0-1 5-2 2-3-.5 1-2Z" fill="#4c3d30" stroke="#302922" stroke-width=".5"/><path d="M6 24l5 0-.5 2-4-.3Z" fill="#302824"/></g>
-<g transform="translate(0 0.18) rotate(13 29 19)"><path d="M27 19l4-1-1 5 1 2-4 0-1-2Z" fill="#4c3d30" stroke="#302922" stroke-width=".5"/><path d="M27 24l4 0 1 2-5 0Z" fill="#302824"/></g>
-<g transform="translate(0 0.6)"><path d="M3 17q0-9 11-11 9-3 17 2 7 4 5 12-4 5-16 5Q6 25 3 17Z" fill="#604b3a" stroke="#362d28" stroke-width=".7"/>
-<path d="m5 15 4-6 7-3 8 0 7 4-2 4-9-2-9 5Z" fill="#80644a"/>
-<path d="m7 9 2-3 2 2 2-4 2 2 3-3 2 3 3-2 2 3 3-1 2 4" fill="#4e3b30"/>
-<path d="m23 10 7-2 6 4 1 6-4 3-7-1-2-6Z" fill="#72533e"/>
-<path d="m30 10 4 3-3 2-4-3Z" fill="#a47b5a"/>
-<path d="m31 17 6-2 2 2-1 4-7 0Z" fill="#a98a69" stroke="#664c3b" stroke-width=".5"/>
-<ellipse cx="37" cy="18" rx="1.1" ry=".65" fill="#59463d"/>
-<path d="m29 18 3 0-1 3-2 2-1-1Z" fill="#e8d9bb" stroke="#7d6b5e" stroke-width=".5"/>
-<circle cx="32" cy="13" r=".9" fill="#1d2021"/>
-<path d="m5 13 4-3m3 11 9 1m-13-5 4 1m7-9 5 1" stroke="#a0805c" stroke-width=".65" opacity=".8"/></g>
+<g transform="translate(0 0.19) rotate(15.32 13.7 20.6)"><path d="M12.4 20.4 15 20.4 14.6 23.4 14.8 25.1H13L12.8 23.2Z" fill="#3a2e25" stroke="#262019" stroke-width="0.45" stroke-linejoin="round"/></g>
+<g transform="translate(0 0.19) rotate(-15.62 25.8 20.7)"><path d="M24.6 20.6 27 20.4 26.8 23.4 27 25.1H25.2L25 23.2Z" fill="#3a2e25" stroke="#262019" stroke-width="0.45" stroke-linejoin="round"/></g>
+<g transform="translate(0 0.19) rotate(15.32 13.7 20.6)"><path d="M12.8 24.9 15 24.8 15.3 25.9H12.6Z" fill="#262019"/></g>
+<g transform="translate(0 0.19) rotate(-15.62 25.8 20.7)"><path d="M25 24.9 27.2 24.8 27.5 25.9H24.8Z" fill="#262019"/></g>
+<g transform="translate(0 0.6)"><path d="M4.4 13.6Q2.4 13.2 1.8 15.4" fill="none" stroke="#4e3b30" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1.2 15 2.4 15.4 1.5 16.9Z" fill="#4e3b30"/></g>
+<g transform="translate(0 0.13) rotate(-10.01 9.4 17.6)"><path d="M5.6 16.6Q8.6 15 11.6 16.2L12.4 19.8 11.4 22.4 11.6 24.6 9.2 24.7 9 22.6 7.6 21.2Z" fill="#4c3d30" stroke="#302922" stroke-width="0.5" stroke-linejoin="round"/></g>
+<g transform="translate(0 0.16) rotate(11.32 28.2 18)"><path d="M26.4 17 30 16.6 30.4 20.6 29.6 22.6 29.8 24.6 27.4 24.7 27.2 22.6 26.4 20.8Z" fill="#4c3d30" stroke="#302922" stroke-width="0.5" stroke-linejoin="round"/></g>
+<g transform="translate(0 0.6)"><path d="M3.8 16Q4.6 10.4 10.4 8.6L17.4 7 24.4 5.8 28.6 7.6 31.6 11.4 31.8 17.8 29.6 21.2 25.2 22.6 16.4 23.4 9.6 22.8 5.4 20.6Z" fill="#604b3a" stroke="#362d28" stroke-width="0.7" stroke-linejoin="round"/>
+<path d="M5 14.4Q6 11.4 10.4 10L17.4 8.4 24.4 7.4 28.8 9.4 26 11.6 19.4 11.2 12.4 12.8 7.2 15.8Z" fill="#80644a"/>
+<path d="M6.6 21 9.8 22.6 16.4 23.2 25.2 22.4 28.4 21 24.6 20.4 16.8 21.2 10.2 20.4Z" fill="#4c3d30"/>
+<path d="M9 13.4 12 12.6M15.6 12.4 19 11.8M8.4 17.6 11.6 17.2M17.4 15.6 21 15.2M22.4 18.4 25.6 18.2M14 19.4 17.4 19.6" fill="none" stroke="#a0805c" stroke-width="0.55" stroke-linecap="round" stroke-linejoin="round" opacity=".75"/>
+<path d="M8.4 9.6 9 6.8 10.6 8.2 12 5.4 13.4 7.4 15.2 4.4 16.6 6.6 18.6 3.6 19.8 6 22 3 23 5.4 25.4 3.4 26 6 28.2 4.8 28.4 7.6 30.4 7.4 29.6 9.6 24.4 7.4 17.4 8.4 10.4 10Z" fill="#4e3b30" stroke="#362d28" stroke-width="0.5" stroke-linejoin="round"/>
+<path d="M9 6.8 9.7 8.6 9.2 8.8ZM12 5.4 12.6 7.6 12 7.8ZM15.2 4.4 15.8 7 15.2 7.1ZM18.6 3.6 19.1 6.4 18.5 6.5ZM22 3 22.4 5.8 21.8 5.9ZM25.4 3.4 25.6 6.1 25 6.1ZM28.2 4.8 28.1 7.4 27.6 7.3Z" fill="#80644a"/>
+<path d="M6.2 16.4Q10 15.2 12 19.6" fill="none" stroke="#3e3128" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M26.8 14.6Q29.8 15.4 30 20" fill="none" stroke="#3e3128" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(0 0.13) rotate(-10.01 9.4 17.6)"><path d="M8.8 24.5 11.8 24.4 12.2 26H8.4Z" fill="#302824"/></g>
+<g transform="translate(0 0.16) rotate(11.32 28.2 18)"><path d="M27 24.5 30 24.4 30.4 26H26.6Z" fill="#302824"/></g>
+<g transform="translate(0 0.13) rotate(-10.01 9.4 17.6)"><path d="M10.35 24.6 10.3 25.9" fill="none" stroke="#54463b" stroke-width="0.35" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(0 0.16) rotate(11.32 28.2 18)"><path d="M28.55 24.6 28.5 25.9" fill="none" stroke="#54463b" stroke-width="0.35" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(0 0.6)"><path d="M30.6 9.2 32.4 5.8 33.6 6.2 33 9.6Z" fill="#4e3b30" stroke="#362d28" stroke-width="0.45" stroke-linejoin="round"/>
+<path d="M27.6 9.4 31.2 8 34.6 11 37.6 15.2 39.2 16 39.4 19 36.4 20.6 32.4 21.6 29 19.8 27.4 15Z" fill="#72533e" stroke="#362d28" stroke-width="0.6" stroke-linejoin="round"/>
+<path d="M31.2 8.3 34.4 11.2 37.2 15.2 35.4 14.6 32.6 11.8 30.4 10.6Z" fill="#80644a"/>
+<path d="M29.2 19.6 32.4 21.4 36.4 20.4 34.4 19.4 31.4 18.2Z" fill="#5a4434"/>
+<path d="M37.8 15.3 39.4 16 39.6 18.8 38.6 19.4 37.5 17.8Z" fill="#a98a69" stroke="#664c3b" stroke-width="0.45" stroke-linejoin="round"/>
+<ellipse cx="38.85" cy="17.3" rx=".42" ry=".75" fill="#59463d"/>
+<path d="M36.4 20.4 33.6 20.2" fill="none" stroke="#3e3128" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M34.2 20.1Q36.9 19.8 37.1 15.6 35.8 17.9 33.9 18.7Z" fill="#e8d9bb" stroke="#7d6b5e" stroke-width="0.45" stroke-linejoin="round"/>
+<path d="M34.6 19.7Q36.5 19.2 36.95 16.6 36.3 18.6 34.4 19.1Z" fill="#c9b896"/>
+<path d="M31.4 11.5 34.3 11.8 33.7 12.6 31.6 12.4Z" fill="#4e3b30"/>
+<path d="M32.1 13.1Q33 12.4 33.9 12.9 33.3 13.7 32.4 13.6Z" fill="#1d2021"/>
+<circle cx="33.25" cy="12.95" r="0.24" fill="#f3e6cc"/>
+<path d="M28.8 9.6 29.6 5 32 8.6Z" fill="#72533e" stroke="#362d28" stroke-width="0.5" stroke-linejoin="round"/>
+<path d="M29.5 8.8 29.9 6.4 31.2 8.4Z" fill="#a47b5a"/></g>
 </svg>
